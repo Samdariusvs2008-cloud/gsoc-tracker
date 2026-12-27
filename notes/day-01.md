@@ -1,0 +1,3 @@
+- Python version: 3.14.6 (global)
+- Goal: Get selected for GSoC 2027
+- Exam pause: Jan 5 - Jan 13, 2027
