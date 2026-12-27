@@ -1,3 +1,4 @@
 - Python version: 3.14.6 (global)
 - Goal: Get selected for GSoC 2027
 - Exam pause: Jan 5 - Jan 13, 2027
+- This is day 1 of learning git
